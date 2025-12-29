@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128616909236",
+    "project_id": "grannyrecipe-a4d8d",
+    "storage_bucket": "grannyrecipe-a4d8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128616909236:android:54334bd47ecc697fdd8ae1",
+        "android_client_info": {
+          "package_name": "com.example.grannyrecipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTbhhXGMPnAI9qCYw3scEmv1BI6DUFEQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
